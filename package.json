@@ -1,12 +1,14 @@
 {
   "name": "najda",
-  "version": "1.0.0",
-  "private": true,
+  "version": "1.1.0",
+  "description": "نجدة: تطبيق مساعدة الطريق بين القدس ورام الله",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node --no-warnings index.js"
   },
-  "engines": {
-    "node": ">=22.5.0 <25"
+  "engines": { "node": ">=22.5" },
+  "license": "MIT",
+  "dependencies": {
+    "@libsql/client": "^0.18.0"
   }
 }
